@@ -1,0 +1,27 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# Archivos de compilación
+*.out
+*.class
+*.exe
+*.dll
+
+# Configuración de editores
+.vscode/
+.idea/
+*.iml
+
+# Entornos virtuales y dependencias
+node_modules/
+vendor/
