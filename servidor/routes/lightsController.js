@@ -3,7 +3,7 @@ let ultimoCheck = null;
 let estadoPrevio = estado; 
 
 const { enviarNotificacion } = require('../telegram');
-const { enviarArduino, obtenerEstadoArduino } = require('./logicControllerLightArduino');
+//const { enviarArduino, obtenerEstadoArduino } = require('./logicControllerLightArduino');
 
 // ---- Lógica de actualización (AUTO) ----
 async function actualizarEstado(ahora, amanecer, atardecer) {
